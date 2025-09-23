@@ -1,0 +1,105 @@
+.container {
+    display: flex;
+    min-height: 100vh;
+    background: #f9fbf5;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background: #fff;
+    padding: 1rem;
+    border-right: 1px solid #eee;
+}
+
+.logo img {
+    height: 200px;
+    margin-bottom: 2rem;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 0.5rem 0;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #333;
+    transition: background 0.2s;
+    font-weight: 500;
+}
+
+.icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+    display: inline-block;
+}
+
+.sidebar a:hover {
+    background: #e8f5e9;
+}
+
+.sidebar .active {
+    background: #2e7d32;
+    color: #fff !important;
+}
+
+/* Main */
+.main {
+    flex: 1;
+    padding: 2rem;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.profile {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+}
+
+/* Cards - 2x2 matrix */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    max-width: 1500px;
+
+}
+
+.card {
+    background: white;
+    padding: 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.card p {
+    color: black;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.card h3 {
+    font-size: 3rem;
+    margin-top: 0.5rem;
+    color: black;
+}
